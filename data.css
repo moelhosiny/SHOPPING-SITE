@@ -1,0 +1,7 @@
+h1{
+    display: grid;
+    justify-content: center;
+    padding: 50px;
+    color: blue;
+    font-size: xx-large;
+}
